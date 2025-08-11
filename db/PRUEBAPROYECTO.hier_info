@@ -1,0 +1,971 @@
+|PROYECTO
+ERROR <= inst21.DB_MAX_OUTPUT_PORT_TYPE
+Q0 <= MEF:MEF.Q0
+RECARGAR => MEF:MEF.R
+START => MEF:MEF.S
+CONTINUAR => MEF:MEF.C
+Q1 <= MEF:MEF.Q1
+Q2 <= MEF:MEF.Q2
+LOADI => inst36.IN1
+LOADI => inst26.IN1
+DATA[0] <> inst3[0]
+DATA[1] <> inst3[1]
+DATA[2] <> inst3[2]
+DATA[3] <> inst3[3]
+DATA[4] <> inst3[4]
+DATA[5] <> inst3[5]
+DATA[6] <> inst3[6]
+DATA[7] <> inst3[7]
+DATA[8] <> inst3[8]
+DATA[9] <> inst3[9]
+DATA[10] <> inst3[10]
+DATA[11] <> inst3[11]
+CLOCK => REGISTRO12BPIPO:VALORINICIAL.clock
+CLOCK => REGISTRO12BPIPO:VALORFINAL.clock
+CLOCK => REGISTRO12BPIPO:VALORACTUAL.clock
+CLOCK => MEF:MEF.CLK
+LOADF => inst27.IN0
+LOADF => inst38.IN1
+UPN_DOWN => inst37.IN0
+UPN_DOWN => inst17.IN1
+UPN_DOWN => inst5.IN0
+UPN_DOWN => SUMADORRESTADOR:inst.UPN/DOWN
+UPN_DOWN => inst14.IN0
+UPN_DOWN => inst10.IN1
+UPN_DOWN => inst7.IN0
+b0 => SUMADORRESTADOR:inst.B0
+b0 => inst46.IN1
+b1 => SUMADORRESTADOR:inst.B1
+b1 => inst46.IN0
+b2 => SUMADORRESTADOR:inst.B2
+b2 => inst46.IN2
+FIN <= MEF:MEF.FIN
+PAUSA <= inst46.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|MEF:MEF
+Q2 <= inst35.DB_MAX_OUTPUT_PORT_TYPE
+Q1 <= inst34.DB_MAX_OUTPUT_PORT_TYPE
+Q0 <= inst33.DB_MAX_OUTPUT_PORT_TYPE
+V => inst.IN0
+V => inst17.IN0
+V => inst18.IN0
+V => inst23.IN0
+S => inst7.IN0
+S => inst20.IN0
+S => inst24.IN0
+R => inst11.IN0
+C => inst16.IN0
+CLK => inst33.CLK
+CLK => inst34.CLK
+CLK => inst35.CLK
+FIN <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP1
+S1 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+B0 => inst31.IN0
+A0 => SUM1B:inst.A
+B1 => inst30.IN0
+A1 => SUM1B:inst2.A
+B2 => inst29.IN0
+A2 => SUM1B:inst4.A
+B3 => inst32.IN0
+A3 => SUM1B:inst5.A
+B4 => inst33.IN0
+A4 => SUM1B:inst6.A
+B5 => inst34.IN0
+A5 => SUM1B:inst7.A
+B6 => inst35.IN0
+A6 => SUM1B:inst8.A
+B7 => inst36.IN0
+A7 => SUM1B:inst9.A
+B8 => inst37.IN0
+A8 => SUM1B:inst10.A
+B9 => inst38.IN0
+A9 => SUM1B:inst11.A
+B10 => inst39.IN0
+A10 => SUM1B:inst12.A
+B11 => inst40.IN0
+A11 => SUM1B:inst13.A
+S2 <= inst41.DB_MAX_OUTPUT_PORT_TYPE
+S0 <= inst42.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP1|SUM1B:inst2
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP1|SUM1B:inst
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP1|SUM1B:inst4
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP1|SUM1B:inst7
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP1|SUM1B:inst6
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP1|SUM1B:inst5
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP1|SUM1B:inst10
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP1|SUM1B:inst9
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP1|SUM1B:inst8
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP1|SUM1B:inst13
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP1|SUM1B:inst12
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP1|SUM1B:inst11
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|REGISTRO12BPIPO:VALORINICIAL
+out1 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+in1 => inst.DATAIN
+clock => inst.CLK
+clock => inst1.CLK
+clock => inst2.CLK
+clock => inst3.CLK
+clock => inst5.CLK
+clock => inst4.CLK
+clock => inst6.CLK
+clock => inst7.CLK
+clock => inst8.CLK
+clock => inst9.CLK
+clock => inst10.CLK
+clock => inst11.CLK
+enable => inst.ENA
+enable => inst1.ENA
+enable => inst2.ENA
+enable => inst3.ENA
+enable => inst5.ENA
+enable => inst4.ENA
+enable => inst6.ENA
+enable => inst7.ENA
+enable => inst8.ENA
+enable => inst9.ENA
+enable => inst10.ENA
+enable => inst11.ENA
+out2 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+in2 => inst1.DATAIN
+out3 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+in3 => inst2.DATAIN
+out4 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+in4 => inst3.DATAIN
+out5 <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+in5 => inst5.DATAIN
+out6 <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+in6 => inst4.DATAIN
+out7 <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+in7 => inst6.DATAIN
+out8 <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+in8 => inst7.DATAIN
+out9 <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+in9 => inst8.DATAIN
+out10 <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+in10 => inst9.DATAIN
+out11 <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+in11 => inst10.DATAIN
+out12 <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+in12 => inst11.DATAIN
+
+
+|PROYECTO|REGISTRO12BPIPO:VALORFINAL
+out1 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+in1 => inst.DATAIN
+clock => inst.CLK
+clock => inst1.CLK
+clock => inst2.CLK
+clock => inst3.CLK
+clock => inst5.CLK
+clock => inst4.CLK
+clock => inst6.CLK
+clock => inst7.CLK
+clock => inst8.CLK
+clock => inst9.CLK
+clock => inst10.CLK
+clock => inst11.CLK
+enable => inst.ENA
+enable => inst1.ENA
+enable => inst2.ENA
+enable => inst3.ENA
+enable => inst5.ENA
+enable => inst4.ENA
+enable => inst6.ENA
+enable => inst7.ENA
+enable => inst8.ENA
+enable => inst9.ENA
+enable => inst10.ENA
+enable => inst11.ENA
+out2 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+in2 => inst1.DATAIN
+out3 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+in3 => inst2.DATAIN
+out4 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+in4 => inst3.DATAIN
+out5 <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+in5 => inst5.DATAIN
+out6 <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+in6 => inst4.DATAIN
+out7 <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+in7 => inst6.DATAIN
+out8 <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+in8 => inst7.DATAIN
+out9 <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+in9 => inst8.DATAIN
+out10 <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+in10 => inst9.DATAIN
+out11 <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+in11 => inst10.DATAIN
+out12 <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+in12 => inst11.DATAIN
+
+
+|PROYECTO|comparador12Bits:COMP2
+S1 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+B0 => inst31.IN0
+A0 => SUM1B:inst.A
+B1 => inst30.IN0
+A1 => SUM1B:inst2.A
+B2 => inst29.IN0
+A2 => SUM1B:inst4.A
+B3 => inst32.IN0
+A3 => SUM1B:inst5.A
+B4 => inst33.IN0
+A4 => SUM1B:inst6.A
+B5 => inst34.IN0
+A5 => SUM1B:inst7.A
+B6 => inst35.IN0
+A6 => SUM1B:inst8.A
+B7 => inst36.IN0
+A7 => SUM1B:inst9.A
+B8 => inst37.IN0
+A8 => SUM1B:inst10.A
+B9 => inst38.IN0
+A9 => SUM1B:inst11.A
+B10 => inst39.IN0
+A10 => SUM1B:inst12.A
+B11 => inst40.IN0
+A11 => SUM1B:inst13.A
+S2 <= inst41.DB_MAX_OUTPUT_PORT_TYPE
+S0 <= inst42.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP2|SUM1B:inst2
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP2|SUM1B:inst
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP2|SUM1B:inst4
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP2|SUM1B:inst7
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP2|SUM1B:inst6
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP2|SUM1B:inst5
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP2|SUM1B:inst10
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP2|SUM1B:inst9
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP2|SUM1B:inst8
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP2|SUM1B:inst13
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP2|SUM1B:inst12
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|comparador12Bits:COMP2|SUM1B:inst11
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|REGISTRO12BPIPO:VALORACTUAL
+out1 <= inst.DB_MAX_OUTPUT_PORT_TYPE
+in1 => inst.DATAIN
+clock => inst.CLK
+clock => inst1.CLK
+clock => inst2.CLK
+clock => inst3.CLK
+clock => inst5.CLK
+clock => inst4.CLK
+clock => inst6.CLK
+clock => inst7.CLK
+clock => inst8.CLK
+clock => inst9.CLK
+clock => inst10.CLK
+clock => inst11.CLK
+enable => inst.ENA
+enable => inst1.ENA
+enable => inst2.ENA
+enable => inst3.ENA
+enable => inst5.ENA
+enable => inst4.ENA
+enable => inst6.ENA
+enable => inst7.ENA
+enable => inst8.ENA
+enable => inst9.ENA
+enable => inst10.ENA
+enable => inst11.ENA
+out2 <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+in2 => inst1.DATAIN
+out3 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+in3 => inst2.DATAIN
+out4 <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+in4 => inst3.DATAIN
+out5 <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+in5 => inst5.DATAIN
+out6 <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+in6 => inst4.DATAIN
+out7 <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+in7 => inst6.DATAIN
+out8 <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+in8 => inst7.DATAIN
+out9 <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+in9 => inst8.DATAIN
+out10 <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+in10 => inst9.DATAIN
+out11 <= inst10.DB_MAX_OUTPUT_PORT_TYPE
+in11 => inst10.DATAIN
+out12 <= inst11.DB_MAX_OUTPUT_PORT_TYPE
+in12 => inst11.DATAIN
+
+
+|PROYECTO|BUSMUX:inst39
+dataa[0] => lpm_mux:$00000.data[0][0]
+dataa[1] => lpm_mux:$00000.data[0][1]
+dataa[2] => lpm_mux:$00000.data[0][2]
+dataa[3] => lpm_mux:$00000.data[0][3]
+dataa[4] => lpm_mux:$00000.data[0][4]
+dataa[5] => lpm_mux:$00000.data[0][5]
+dataa[6] => lpm_mux:$00000.data[0][6]
+dataa[7] => lpm_mux:$00000.data[0][7]
+dataa[8] => lpm_mux:$00000.data[0][8]
+dataa[9] => lpm_mux:$00000.data[0][9]
+dataa[10] => lpm_mux:$00000.data[0][10]
+dataa[11] => lpm_mux:$00000.data[0][11]
+datab[0] => lpm_mux:$00000.data[1][0]
+datab[1] => lpm_mux:$00000.data[1][1]
+datab[2] => lpm_mux:$00000.data[1][2]
+datab[3] => lpm_mux:$00000.data[1][3]
+datab[4] => lpm_mux:$00000.data[1][4]
+datab[5] => lpm_mux:$00000.data[1][5]
+datab[6] => lpm_mux:$00000.data[1][6]
+datab[7] => lpm_mux:$00000.data[1][7]
+datab[8] => lpm_mux:$00000.data[1][8]
+datab[9] => lpm_mux:$00000.data[1][9]
+datab[10] => lpm_mux:$00000.data[1][10]
+datab[11] => lpm_mux:$00000.data[1][11]
+sel => lpm_mux:$00000.sel[0]
+result[0] <= lpm_mux:$00000.result[0]
+result[1] <= lpm_mux:$00000.result[1]
+result[2] <= lpm_mux:$00000.result[2]
+result[3] <= lpm_mux:$00000.result[3]
+result[4] <= lpm_mux:$00000.result[4]
+result[5] <= lpm_mux:$00000.result[5]
+result[6] <= lpm_mux:$00000.result[6]
+result[7] <= lpm_mux:$00000.result[7]
+result[8] <= lpm_mux:$00000.result[8]
+result[9] <= lpm_mux:$00000.result[9]
+result[10] <= lpm_mux:$00000.result[10]
+result[11] <= lpm_mux:$00000.result[11]
+
+
+|PROYECTO|BUSMUX:inst39|lpm_mux:$00000
+data[0][0] => mux_j0d:auto_generated.data[0]
+data[0][1] => mux_j0d:auto_generated.data[1]
+data[0][2] => mux_j0d:auto_generated.data[2]
+data[0][3] => mux_j0d:auto_generated.data[3]
+data[0][4] => mux_j0d:auto_generated.data[4]
+data[0][5] => mux_j0d:auto_generated.data[5]
+data[0][6] => mux_j0d:auto_generated.data[6]
+data[0][7] => mux_j0d:auto_generated.data[7]
+data[0][8] => mux_j0d:auto_generated.data[8]
+data[0][9] => mux_j0d:auto_generated.data[9]
+data[0][10] => mux_j0d:auto_generated.data[10]
+data[0][11] => mux_j0d:auto_generated.data[11]
+data[1][0] => mux_j0d:auto_generated.data[12]
+data[1][1] => mux_j0d:auto_generated.data[13]
+data[1][2] => mux_j0d:auto_generated.data[14]
+data[1][3] => mux_j0d:auto_generated.data[15]
+data[1][4] => mux_j0d:auto_generated.data[16]
+data[1][5] => mux_j0d:auto_generated.data[17]
+data[1][6] => mux_j0d:auto_generated.data[18]
+data[1][7] => mux_j0d:auto_generated.data[19]
+data[1][8] => mux_j0d:auto_generated.data[20]
+data[1][9] => mux_j0d:auto_generated.data[21]
+data[1][10] => mux_j0d:auto_generated.data[22]
+data[1][11] => mux_j0d:auto_generated.data[23]
+sel[0] => mux_j0d:auto_generated.sel[0]
+clock => ~NO_FANOUT~
+aclr => ~NO_FANOUT~
+clken => ~NO_FANOUT~
+result[0] <= mux_j0d:auto_generated.result[0]
+result[1] <= mux_j0d:auto_generated.result[1]
+result[2] <= mux_j0d:auto_generated.result[2]
+result[3] <= mux_j0d:auto_generated.result[3]
+result[4] <= mux_j0d:auto_generated.result[4]
+result[5] <= mux_j0d:auto_generated.result[5]
+result[6] <= mux_j0d:auto_generated.result[6]
+result[7] <= mux_j0d:auto_generated.result[7]
+result[8] <= mux_j0d:auto_generated.result[8]
+result[9] <= mux_j0d:auto_generated.result[9]
+result[10] <= mux_j0d:auto_generated.result[10]
+result[11] <= mux_j0d:auto_generated.result[11]
+
+
+|PROYECTO|BUSMUX:inst39|lpm_mux:$00000|mux_j0d:auto_generated
+data[0] => result_node[0].IN1
+data[1] => result_node[1].IN1
+data[2] => result_node[2].IN1
+data[3] => result_node[3].IN1
+data[4] => result_node[4].IN1
+data[5] => result_node[5].IN1
+data[6] => result_node[6].IN1
+data[7] => result_node[7].IN1
+data[8] => result_node[8].IN1
+data[9] => result_node[9].IN1
+data[10] => result_node[10].IN1
+data[11] => result_node[11].IN1
+data[12] => result_node[0].IN1
+data[13] => result_node[1].IN1
+data[14] => result_node[2].IN1
+data[15] => result_node[3].IN1
+data[16] => result_node[4].IN1
+data[17] => result_node[5].IN1
+data[18] => result_node[6].IN1
+data[19] => result_node[7].IN1
+data[20] => result_node[8].IN1
+data[21] => result_node[9].IN1
+data[22] => result_node[10].IN1
+data[23] => result_node[11].IN1
+result[0] <= result_node[0].DB_MAX_OUTPUT_PORT_TYPE
+result[1] <= result_node[1].DB_MAX_OUTPUT_PORT_TYPE
+result[2] <= result_node[2].DB_MAX_OUTPUT_PORT_TYPE
+result[3] <= result_node[3].DB_MAX_OUTPUT_PORT_TYPE
+result[4] <= result_node[4].DB_MAX_OUTPUT_PORT_TYPE
+result[5] <= result_node[5].DB_MAX_OUTPUT_PORT_TYPE
+result[6] <= result_node[6].DB_MAX_OUTPUT_PORT_TYPE
+result[7] <= result_node[7].DB_MAX_OUTPUT_PORT_TYPE
+result[8] <= result_node[8].DB_MAX_OUTPUT_PORT_TYPE
+result[9] <= result_node[9].DB_MAX_OUTPUT_PORT_TYPE
+result[10] <= result_node[10].DB_MAX_OUTPUT_PORT_TYPE
+result[11] <= result_node[11].DB_MAX_OUTPUT_PORT_TYPE
+sel[0] => result_node[11].IN0
+sel[0] => _.IN0
+sel[0] => result_node[10].IN0
+sel[0] => _.IN0
+sel[0] => result_node[9].IN0
+sel[0] => _.IN0
+sel[0] => result_node[8].IN0
+sel[0] => _.IN0
+sel[0] => result_node[7].IN0
+sel[0] => _.IN0
+sel[0] => result_node[6].IN0
+sel[0] => _.IN0
+sel[0] => result_node[5].IN0
+sel[0] => _.IN0
+sel[0] => result_node[4].IN0
+sel[0] => _.IN0
+sel[0] => result_node[3].IN0
+sel[0] => _.IN0
+sel[0] => result_node[2].IN0
+sel[0] => _.IN0
+sel[0] => result_node[1].IN0
+sel[0] => _.IN0
+sel[0] => result_node[0].IN0
+sel[0] => _.IN0
+
+
+|PROYECTO|SUMADORRESTADOR:inst
+S0 <= SUM1B:inst.S
+UPN/DOWN => SUM1B:inst.C_IN
+UPN/DOWN => inst17.IN1
+UPN/DOWN => inst16.IN1
+UPN/DOWN => inst15.IN1
+UPN/DOWN => SUM1B:inst3.B
+UPN/DOWN => SUM1B:inst4.B
+UPN/DOWN => SUM1B:inst5.B
+UPN/DOWN => SUM1B:inst7.B
+UPN/DOWN => SUM1B:inst8.B
+UPN/DOWN => SUM1B:inst10.B
+UPN/DOWN => SUM1B:inst12.B
+UPN/DOWN => SUM1B:inst13.B
+UPN/DOWN => SUM1B:inst18.B
+B0 => inst17.IN0
+A0 => SUM1B:inst.A
+S1 <= SUM1B:inst1.S
+B1 => inst16.IN0
+A1 => SUM1B:inst1.A
+S2 <= SUM1B:inst2.S
+B2 => inst15.IN0
+A2 => SUM1B:inst2.A
+S3 <= SUM1B:inst3.S
+A3 => SUM1B:inst3.A
+S4 <= SUM1B:inst4.S
+A4 => SUM1B:inst4.A
+S5 <= SUM1B:inst5.S
+A5 => SUM1B:inst5.A
+S6 <= SUM1B:inst7.S
+A6 => SUM1B:inst7.A
+S7 <= SUM1B:inst8.S
+A7 => SUM1B:inst8.A
+S8 <= SUM1B:inst10.S
+A8 => SUM1B:inst10.A
+S9 <= SUM1B:inst12.S
+A9 => SUM1B:inst12.A
+S10 <= SUM1B:inst13.S
+A10 => SUM1B:inst13.A
+S11 <= SUM1B:inst18.S
+A11 => SUM1B:inst18.A
+C_OUT <= SUM1B:inst18.C_out
+
+
+|PROYECTO|SUMADORRESTADOR:inst|SUM1B:inst
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|SUMADORRESTADOR:inst|SUM1B:inst1
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|SUMADORRESTADOR:inst|SUM1B:inst2
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|SUMADORRESTADOR:inst|SUM1B:inst3
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|SUMADORRESTADOR:inst|SUM1B:inst4
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|SUMADORRESTADOR:inst|SUM1B:inst5
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|SUMADORRESTADOR:inst|SUM1B:inst7
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|SUMADORRESTADOR:inst|SUM1B:inst8
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|SUMADORRESTADOR:inst|SUM1B:inst10
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|SUMADORRESTADOR:inst|SUM1B:inst12
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|SUMADORRESTADOR:inst|SUM1B:inst13
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|PROYECTO|SUMADORRESTADOR:inst|SUM1B:inst18
+C_out <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+A => inst1.IN0
+A => inst.IN0
+A => inst5.IN0
+B => inst1.IN1
+B => inst2.IN0
+B => inst6.IN1
+C_IN => inst2.IN1
+C_IN => inst.IN1
+C_IN => inst5.IN1
+S <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+
+
